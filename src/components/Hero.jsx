@@ -16,8 +16,13 @@ const Hero = () => {
         }}
       />
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 w-full pt-24 pb-20 sm:pt-32 sm:pb-28">
+        {/* Name */}
+        <p className="font-mono text-secondary text-[1rem] sm:text-[1.25rem] tracking-[0.3em] uppercase mb-2 font-bold italic">
+          Mohit
+        </p>
+
         {/* Monospace label */}
-        <p className="font-mono text-muted text-[0.6875rem] tracking-[0.2em] uppercase mb-6">
+        <p className="font-mono text-text-primary text-[0.875rem] sm:text-[1rem] tracking-[0.2em] uppercase mb-6 italic">
           AI/ML Engineer · Gen AI Developer — Bengaluru, India
         </p>
 
@@ -37,7 +42,7 @@ const Hero = () => {
         {/* Meta line */}
         <p className="font-mono text-muted text-[0.75rem] tracking-wide mb-10">
           Currently at{" "}
-          <span className="text-accent">SAP Labs India</span>
+          <span className="text-accent font-bold text-[1rem] sm:text-[1.125rem]">SAP Labs India</span>
         </p>
 
         {/* CTA Links */}
