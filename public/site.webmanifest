@@ -1,0 +1,16 @@
+{
+  "name": "Mohit Naskar — AI/ML Engineer",
+  "short_name": "Mohit Naskar",
+  "description": "AI/ML Engineer and Gen AI Developer at SAP Labs India.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#790B13",
+  "theme_color": "#790B13",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
