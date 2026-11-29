@@ -9,7 +9,7 @@ const Hero = () => {
         src={composeImg}
         alt=""
         aria-hidden="true"
-        className="absolute right-0 top-0 h-full w-1/2 lg:w-[55%] object-cover object-center opacity-[0.13] pointer-events-none select-none hidden sm:block"
+        className="absolute right-0 top-0 h-full w-3/4 sm:w-1/2 lg:w-[55%] object-cover object-center opacity-[0.13] pointer-events-none select-none"
         style={{
           maskImage: "linear-gradient(to right, transparent 0%, black 40%)",
           WebkitMaskImage: "linear-gradient(to right, transparent 0%, black 40%)",
