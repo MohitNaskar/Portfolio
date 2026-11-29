@@ -45,27 +45,27 @@ const Navbar = () => {
   };
 
   const navBg = isLight
-    ? "bg-white/95 backdrop-blur-sm border-b border-[#E0E0E0]"
-    : "bg-[#111111]/95 backdrop-blur-sm border-b border-[#2A2A2A]";
+    ? "bg-[#FFF0DC]/95 backdrop-blur-sm border-b border-[#D4B896]"
+    : "bg-[#790B13]/95 backdrop-blur-sm border-b border-[#A31520]";
 
   const brandCls = isLight
-    ? "font-mono text-[0.75rem] tracking-widest uppercase transition-colors text-[#444444] hover:text-[#111111]"
-    : "font-mono text-[0.75rem] tracking-widest uppercase transition-colors text-[#ebe9e9] hover:text-white";
+    ? "font-mono text-[0.75rem] tracking-widest uppercase transition-colors text-[#5C0A0F] hover:text-[#790B13]"
+    : "font-mono text-[0.75rem] tracking-widest uppercase transition-colors text-[#FFF0DC] hover:text-white";
 
   const linkCls = (id) => {
     if (active === id) return "font-mono text-[0.75rem] tracking-wide transition-colors text-[#5A8A6A]";
     return isLight
-      ? "font-mono text-[0.75rem] tracking-wide transition-colors text-[#444444] hover:text-[#111111]"
-      : "font-mono text-[0.75rem] tracking-wide transition-colors text-[#ebe9e9] hover:text-white";
+      ? "font-mono text-[0.75rem] tracking-wide transition-colors text-[#5C0A0F] hover:text-[#790B13]"
+      : "font-mono text-[0.75rem] tracking-wide transition-colors text-[#FFF0DC] hover:text-white";
   };
 
   const mobileBtnCls = isLight
-    ? "sm:hidden transition-colors p-1 text-[#444444] hover:text-[#111111]"
-    : "sm:hidden transition-colors p-1 text-[#ebe9e9] hover:text-white";
+    ? "sm:hidden transition-colors p-1 text-[#5C0A0F] hover:text-[#790B13]"
+    : "sm:hidden transition-colors p-1 text-[#FFF0DC] hover:text-white";
 
   const mobileMenuBg = isLight
-    ? "sm:hidden bg-white border-b border-[#E0E0E0]"
-    : "sm:hidden bg-[#111111] border-b border-[#2A2A2A]";
+    ? "sm:hidden bg-[#FFF0DC] border-b border-[#D4B896]"
+    : "sm:hidden bg-[#790B13] border-b border-[#A31520]";
 
   return (
     <nav

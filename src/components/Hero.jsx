@@ -1,6 +1,20 @@
+import composeImg from "../assets/tech/compose.webp";
+
 const Hero = () => {
   return (
-    <section className="relative w-full min-h-screen flex items-center" aria-label="Introduction">
+    <section className="relative w-full min-h-screen flex items-center overflow-hidden" aria-label="Introduction">
+
+      {/* Background image — right side */}
+      <img
+        src={composeImg}
+        alt=""
+        aria-hidden="true"
+        className="absolute right-0 top-0 h-full w-1/2 lg:w-[55%] object-cover object-center opacity-[0.13] pointer-events-none select-none hidden sm:block"
+        style={{
+          maskImage: "linear-gradient(to right, transparent 0%, black 40%)",
+          WebkitMaskImage: "linear-gradient(to right, transparent 0%, black 40%)",
+        }}
+      />
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 w-full pt-24 pb-20 sm:pt-32 sm:pb-28">
         {/* Monospace label */}
         <p className="font-mono text-muted text-[0.6875rem] tracking-[0.2em] uppercase mb-6">
