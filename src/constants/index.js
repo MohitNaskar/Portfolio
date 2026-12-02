@@ -161,6 +161,14 @@ export const projects = [
 
 export const engineeringNotes = [
   {
+    date: "Dec 2026",
+    category: "Agentic AI",
+    title: "Hands-On Agentic AI: Tools, Memory & Autonomous Agents",
+    description:
+      "Experiments building agentic AI systems with LangChain — covering prompt engineering, chain composition, tool calling, memory strategies, RAG integration, and wiring autonomous agents with OpenAI and other LLM providers.",
+    link: "https://github.com/MohitNaskar/AgenticAI",
+  },
+  {
     date: "Nov 2026",
     category: "Deep Learning",
     title: "Training a 1.5B Parameter GPT from Scratch",
