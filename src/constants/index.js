@@ -3,7 +3,7 @@ import {
   ineuron,
   gpt15b,
   matinee,
-  banking_system,
+  querypilot,
   gowthami,
   darren,
 } from "../assets";
@@ -147,22 +147,33 @@ export const projects = [
     live_demo_link: "https://matineea.vercel.app",
   },
   {
-    name: "Banking System",
-    category: "Backend Engineering",
+    name: "QueryPilot",
+    category: "Agentic AI · Full Stack",
     description:
-      "A Python and SQL-based banking system supporting account creation, deposits, withdrawals, and transaction history. Demonstrates backend data modelling, state management, and relational database design.",
+      "An agentic Text-to-SQL data analyst that converts natural language into validated SQL queries. Built with LangGraph for multi-step reasoning, Gemini as the LLM, SQLGlot for query validation and auto-correction, read-only PostgreSQL execution, data visualisation, audit logging, and human-in-the-loop approval workflows.",
     tags: [
-      { name: "Python" },
-      { name: "SQL" },
-      { name: "Data Modelling" },
+      { name: "LangGraph" },
+      { name: "Gemini" },
+      { name: "FastAPI" },
+      { name: "PostgreSQL" },
+      { name: "SQLGlot" },
+      { name: "React" },
     ],
-    image: banking_system,
-    source_code_link: "https://github.com/MohitNaskar/Banking-System-",
-    live_demo_link: null,
+    image: querypilot,
+    source_code_link: "https://github.com/MohitNaskar/QueryPilot",
+    live_demo_link: "https://query-pilot-one.vercel.app/ask",
   },
 ];
 
 export const engineeringNotes = [
+  {
+    date: "Jan 2027",
+    category: "Agentic AI",
+    title: "Building a Text-to-SQL Agent with LangGraph & Gemini",
+    description:
+      "How I built QueryPilot — an agentic data analyst that turns natural language into safe, validated SQL. Covers LangGraph state machines for multi-step reasoning, SQLGlot for query validation and auto-correction, human-in-the-loop approval, read-only execution guardrails, and wiring it all into a FastAPI + React frontend.",
+    link: "https://github.com/MohitNaskar/QueryPilot",
+  },
   {
     date: "Dec 2026",
     category: "Agentic AI",
